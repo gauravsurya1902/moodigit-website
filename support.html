@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moodigit — Support</title>
+<meta name="description" content="Help and contact for MooDigit, Screw Sort, Sortcery and every Moodigit app on iPhone, iPad and Android.">
+<link rel="icon" href="assets/games/moodigit-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FBF8F3,#101222);--card:light-dark(#FFFFFF,#191C30);--ink:light-dark(#15172B,#F2F0EA);--soft:light-dark(#55586F,#B4B6C8);--line:light-dark(#E7E1D6,#2A2D45);--amber:#FFB547;--teal:#4FD1C5;--link:light-dark(#1F6F86,#7FDCD2)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.1;letter-spacing:-.02em;text-wrap:balance;margin:0}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+.hdr{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 22px 'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.brand img{width:36px;height:36px;border-radius:10px}
+.hdr .links{display:flex;gap:4px 22px;font-size:15px;font-weight:500}
+.hdr .links a{color:var(--soft);text-decoration:none;padding:8px 0}
+.hdr .links a:hover{color:var(--ink)}
+.top{padding-block:clamp(40px,6vw,80px) 32px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.top h1{font-size:clamp(38px,5vw,56px)}
+.top p{font-size:18px;color:var(--soft);margin:18px 0 0;max-width:32em}
+.mail{background:var(--ink);color:var(--bg);border-radius:24px;padding:28px}
+.mail h2{font-size:24px}
+.mail p{margin:8px 0 18px;opacity:.85;font-size:15px;color:inherit}
+.mail a.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:14px;background:var(--amber);color:#15172B;font-weight:600;text-decoration:none}
+.mail .addr{display:block;margin-top:12px;font-size:15px;opacity:.85;overflow-wrap:anywhere}
+.mail ul{margin:18px 0 0;padding-left:20px;font-size:15px;opacity:.9}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}}
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-bottom:16px}
+.apps a{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px 10px 10px;text-decoration:none;color:var(--ink)}
+.apps img{width:44px;height:44px;border-radius:11px;flex:none}
+.apps b{font:600 16px 'Space Grotesk',sans-serif;display:block}
+.apps span{font-size:13px;color:var(--soft)}
+@media(max-width:760px){.apps{grid-template-columns:minmax(0,1fr)}}
+.sec{padding-block:clamp(32px,4vw,56px);border-top:1px solid var(--line)}
+.sec>h2{font-size:clamp(26px,3vw,34px);margin-bottom:20px}
+.faq{display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px}
+summary{cursor:pointer;list-style:none;padding:16px 52px 16px 20px;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--soft)}
+details[open] summary::after{content:'–'}
+details>div{padding:0 20px 18px;color:var(--soft)}
+details>div p{margin:0 0 10px}details>div p:last-child{margin:0}
+details ul{margin:0 0 10px;padding-left:20px}
+.ftr{border-top:1px solid var(--line);margin-top:24px}
+.ftr .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-block:26px;font-size:14px;color:var(--soft)}
+.ftr nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+.ftr a{color:var(--soft);text-decoration:none}.ftr a:hover{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+<div class="wrap"><nav aria-label="Main">
+<a class="brand" href="/"><img src="assets/games/moodigit-icon.png" alt="">Moodigit</a>
+<div class="links"><a href="/#moodigit">Games</a><a href="privacy.html">Privacy</a></div>
+</nav></div>
+</header>
+
+<main class="wrap">
+
+<section class="top">
+<div>
+<h1>Support</h1>
+<p>Help for every Moodigit app and game on iPhone, iPad and Android. Most answers are below. If yours isn't, email us and a real person will reply, usually within one to two business days.</p>
+</div>
+<div class="mail">
+<h2>Contact us</h2>
+<p>Bug reports, purchase problems, feedback and ideas are all welcome.</p>
+<a class="btn" href="mailto:moondigitdev@gmail.com?subject=Support%20request">Email support</a>
+<span class="addr">moondigitdev@gmail.com</span>
+<ul>
+<li>Which app, and its version (shown in Settings)</li>
+<li>Your phone model and iOS or Android version</li>
+<li>What happened, with a screenshot if you can</li>
+</ul>
+</div>
+</section>
+
+<nav class="apps" aria-label="Our apps">
+<a href="/#moodigit"><img src="assets/games/moodigit-icon.png" alt=""><div><b>MooDigit</b><span>Code-breaking number puzzle</span></div></a>
+<a href="/#screwsort"><img src="assets/games/screwsort-icon.png" alt=""><div><b>Screw Sort</b><span>Unscrew and sort puzzle</span></div></a>
+<a href="/#sortcery"><img src="assets/games/sortcery-icon.png" alt=""><div><b>Sortcery</b><span>Potion colour-sorting puzzle</span></div></a>
+</nav>
+
+<section class="sec" id="general">
+<h2>Progress and devices</h2>
+<div class="faq">
+<details><summary>Where is my progress saved?</summary><div>
+<p>On your phone. Our apps have no accounts or logins, so levels, coins, streaks and settings are stored only on the device you play on.</p>
+</div></details>
+<details><summary>I deleted the app or got a new phone. Can I get my progress back?</summary><div>
+<p>Because progress lives only on your device, deleting the app removes it, and it doesn't move to a new phone on its own. Your device backup (iCloud or Google backup) may restore app data when you set up a new phone from that backup.</p>
+<p>Anything you bought can always be restored on a new device. See Purchases below.</p>
+</div></details>
+<details><summary>Which devices are supported?</summary><div>
+<p>Our apps run on recent iPhones, iPads and Android phones and tablets. If the app looks wrong or won't open on your device, email us with the device model and system version and we'll look into it.</p>
+</div></details>
+<details><summary>Do I need an internet connection?</summary><div>
+<ul>
+<li><b>Screw Sort</b> and <b>Sortcery</b> play fully offline.</li>
+<li><b>MooDigit</b> plays offline too, except the Daily puzzle, which needs internet so everyone gets the same number.</li>
+</ul>
+<p>Ads and purchases need a connection when they load.</p>
+</div></details>
+</div>
+</section>
+
+<section class="sec" id="purchases">
+<h2>Purchases and ads</h2>
+<div class="faq">
+<details><summary>How do I restore a purchase, like Remove Ads?</summary><div>
+<p>Open the game's Settings and tap <b>Restore purchases</b>, signed in with the same Apple ID or Google account you used to buy. Restoring is always free.</p>
+</div></details>
+<details><summary>I paid but didn't get what I bought.</summary><div>
+<p>First try Restore purchases and restart the app. If it still hasn't arrived, email us with the app name and your order ID (from your Apple or Google receipt email) and we'll sort it out.</p>
+</div></details>
+<details><summary>How do I get a refund?</summary><div>
+<p>Payments go through Apple or Google, so they handle refunds directly:</p>
+<ul>
+<li><b>iPhone and iPad:</b> request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+<li><b>Android:</b> open the Google Play Store, go to Payments &amp; subscriptions, then Budget &amp; history, and choose the order.</li>
+</ul>
+</div></details>
+<details><summary>Why do I see ads, and what does Remove Ads do?</summary><div>
+<p>Ads keep our games free. Where a game offers Remove Ads, it switches off the ads that appear between levels. Optional videos you choose to watch for a reward, such as extra time or a hint, stay available.</p>
+</div></details>
+<details><summary>An ad seems inappropriate or broken.</summary><div>
+<p>Email us with a screenshot and roughly when it appeared, and we'll report it to our ad network. You can also limit ad personalisation in your phone's privacy settings.</p>
+</div></details>
+</div>
+</section>
+
+<section class="sec" id="games">
+<h2>Game help</h2>
+<div class="faq">
+<details><summary>MooDigit: how do bulls and cows work?</summary><div>
+<p>After each guess, a <b>bull</b> means a digit is right and in the right place; a <b>cow</b> means a digit is in the number but in the wrong place. Use Notes to cross digits out as you narrow it down.</p>
+</div></details>
+<details><summary>MooDigit: the Daily puzzle won't load.</summary><div>
+<p>Check you're online, then reopen the app. A new Daily puzzle arrives each day, and it's the same for everyone.</p>
+</div></details>
+<details><summary>Screw Sort and Sortcery: I'm stuck on a level.</summary><div>
+<p>Use Undo or a Hint, or add an extra slot or flask. Every level can be solved, and restarting is always free.</p>
+</div></details>
+<details><summary>There's no sound or vibration.</summary><div>
+<p>Check the sound and music toggles in the game's Settings, your phone's volume, and on iPhone the silent switch. Vibration also follows your phone's system haptics setting.</p>
+</div></details>
+</div>
+</section>
+
+<section class="sec" id="privacy">
+<h2>Privacy and your data</h2>
+<div class="faq">
+<details><summary>What data do your apps collect?</summary><div>
+<p>We don't run accounts, and your game progress stays on your device. Our ad partner, Google AdMob, collects some device data to show and measure ads. Read the full details in our <a href="privacy.html">privacy policy</a> (and the <a href="sortcery/privacy.html">Sortcery privacy policy</a>).</p>
+</div></details>
+<details><summary>How do I delete my data?</summary><div>
+<p>Deleting the app removes all game data from your phone. To reset the advertising ID used by ads, use your phone's settings: on iPhone, Settings, then Privacy &amp; Security, then Tracking; on Android, Settings, then Privacy, then Ads. For anything else, email us.</p>
+</div></details>
+</div>
+</section>
+
+</main>
+
+<footer class="ftr">
+<div class="wrap">
+<span><b style="font-family:'Space Grotesk',sans-serif;color:var(--ink)">Moodigit</b> · Pune, India · © 2026</span>
+<nav aria-label="Legal">
+<a href="/">Home</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="sortcery/privacy.html">Sortcery privacy</a>
+<a href="mailto:moondigitdev@gmail.com">moondigitdev@gmail.com</a>
+</nav>
+</div>
+</footer>
+
+</body>
+</html>
